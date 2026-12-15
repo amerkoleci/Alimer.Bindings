@@ -18,7 +18,6 @@ if (BUILD_SHARED_LIBS)
     endif ()
 endif ()
 
-
 if (NATIVE_ENABLE_INSTALL)
     install(TARGETS ufbx
         ARCHIVE DESTINATION  ${CMAKE_INSTALL_LIBDIR}

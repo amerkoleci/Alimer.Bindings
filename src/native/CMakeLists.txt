@@ -75,3 +75,7 @@ add_subdirectory(box3d)
 add_subdirectory(cgltf)
 add_subdirectory(ufbx)
 add_subdirectory(cimgui)
+
+if(NOT EMSCRIPTEN)
+    add_subdirectory(sdl)
+endif()
